@@ -9,7 +9,7 @@ CatholicVote · Zeale v2 platform rebuild · vendor → in-house infra transitio
 
 ```text
 // SELECTED WORK
-Full case studies → rudyah.com
+Full case studies → work.rudyah.com
 
   /01  Zeale v2 — flagship platform rebuild
   /02  Vendor → in-house infrastructure (~$528K → ~$10.4K)
@@ -31,5 +31,5 @@ wp-sync                     — WordPress file + database sync across servers
 
 ```text
 // CONTACT
-rudyah.com · linkedin.com/in/rudyah · rudolpharthur@gmail.com
+work.rudyah.com · linkedin.com/in/rudyah · rudolpharthur@gmail.com
 ```
